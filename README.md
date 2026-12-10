@@ -154,6 +154,7 @@ Multi-platform feeds that include Upwork alongside other marketplaces.
 - [Upwork additional questions and answers](https://github.com/kcoitk/Upwork-additional-questions-and-answers-of-job-application) - Collected answers to Upwork's application screening questions.
 - [Upwork cover letter samples](https://github.com/rahmandikahaekal/Upwork-coverletter) - Cover letter templates for proposals.
 - [Upwork CoverLetter](https://github.com/qodrorid/Upwork-CoverLetter) - Proposal cover letter examples.
+- [CopyZai Upwork proposal guide and worksheet](https://www.copyzai.com/blog/how-to-write-winning-upwork-proposals) - Free guide and downloadable brief for planning scope, work samples, and a first milestone for an Upwork proposal.
 
 ## Communities & Status
 
