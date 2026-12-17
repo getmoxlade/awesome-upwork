@@ -110,6 +110,7 @@ Tools that analyse the demand side: who is hiring, what they pay, and which post
 - [Upwork High-Intent Projects](https://apify.com/technicaldost/upwork-high-intent-job-lead-scorer) - Filters for postings that signal real budget and intent.
 - [Upwork Jobs with Country Filter](https://apify.com/getdataforme/upwork-jobs-with-country-filter) - Job listings filtered by client country.
 - [Upwork Job Search Scraper](https://apify.com/reapx/upwork-job-search-scraper) - Compare open roles across searches.
+- [Upwork jobs dataset 2026](https://github.com/ffucucuoglu/upwork-jobs-dataset) - 20,000 job postings from November 2026 as CSV, plus median listed rates and budgets for 1,281 skills, 64 categories and 74 client countries. Free.
 
 ## Open-Source Scrapers & Job Feeds
 
