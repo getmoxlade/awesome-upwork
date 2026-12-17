@@ -48,6 +48,7 @@ Model Context Protocol endpoints that let AI agents work with Upwork data and wo
 - [@chinchillaenterprises/mcp-upwork](https://www.npmjs.com/package/@chinchillaenterprises/mcp-upwork) - Upwork MCP server with GraphQL API, proposal webhooks and external token management.
 - [Moxlade — Upwork Buyer Intelligence](https://buyer.moxlade.com/?ref=awesome-upwork) - MCP endpoint over a proprietary Upwork corpus: who the anonymous client behind a posting really is, what they have actually paid, and the market rate for a skill. Answers only; the corpus never leaves.
 - [Upwork MCP — SaaS Ideas](https://apify.com/epicscrapers/upwork-scraper-mcp) - Mines Upwork postings for SaaS product ideas, exposed over MCP.
+- [uphunt-mcp](https://github.com/ffucucuoglu/uphunt-mcp) - Read-only MCP server for searching scored Upwork jobs, checking clients and Connects costs, and looking up listed rates by skill. Rate statistics are free without a key; job tools need an UpHunt account (7-day free trial, then $27 a month).
 
 ## Job Data & Scrapers
 
